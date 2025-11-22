@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="12dp">
+
+    <Spinner
+        android:paddingTop="50dp"
+        android:id="@+id/spTool"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:entries="@array/tools"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:paddingTop="8dp">
+        <View
+            style="@style/SwatchView"
+            android:id="@+id/btnCBlack"
+            android:background="#000000" />
+        <View
+            style="@style/SwatchView"
+            android:id="@+id/btnCRed"
+            android:background="#F44336" />
+        <View
+            style="@style/SwatchView"
+            android:id="@+id/btnCGreen"
+            android:background="#4CAF50" />
+        <View
+            style="@style/SwatchView"
+            android:id="@+id/btnCBlue"
+            android:background="#2196F3" />
+        <View
+            style="@style/SwatchView"
+            android:id="@+id/btnCYellow"
+            android:background="#FFEB3B" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingTop="8dp">
+        <TextView style="@style/LabelText" android:text="Mezclador RGB"/>
+        <View
+            android:id="@+id/vColorPreview"
+            android:layout_width="match_parent"
+            android:layout_height="28dp"
+            android:background="#000"/>
+        <SeekBar style="@style/CustomSeekBar" android:id="@+id/seekR" android:max="255"/>
+        <SeekBar style="@style/CustomSeekBar" android:id="@+id/seekG" android:max="255"/>
+        <SeekBar style="@style/CustomSeekBar" android:id="@+id/seekB" android:max="255"/>
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:paddingTop="8dp"> <TextView
+        style="@style/LabelText"
+        android:text="Grosor: "
+        android:layout_marginEnd="8dp"/>
+
+        <SeekBar
+            android:id="@+id/seekStroke"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:max="60" />
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:paddingTop="8dp"
+        android:paddingBottom="8dp">
+
+        <Button
+            android:id="@+id/btnSave"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="GUARDAR"
+            style="@style/Widget.MaterialComponents.Button"
+            android:layout_marginEnd="4dp" />
+
+        <Button
+            android:id="@+id/btnUndo"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="DESHACER"
+            style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+            android:layout_marginEnd="4dp" />
+
+        <Button
+            android:id="@+id/btnClear"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="LIMPIAR"
+            style="@style/Widget.MaterialComponents.Button.TextButton" />
+
+    </LinearLayout>
+
+    <com.example.practica10.PaintView
+        android:id="@+id/paintView"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:background = "@color/white" />
+
+</LinearLayout>
